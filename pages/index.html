@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Pub/Sub - Introdução</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header>
+        <h1>Guia de Mensagens Pub/Sub</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="recursos.html">Recursos</a>
+            <a href="casos.html">Casos de Uso</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>O que é Pub/Sub?</h2>
+            <p>O modelo <strong>Pub/Sub</strong> (Publicar/Assinar) é um método de comunicação em que os sistemas não dependem 
+               diretamente uns dos outros. Em vez de se conectarem entre si, eles trocam informações por meio de <em>tópicos</em>.</p>
+
+            <p>Quem publica uma mensagem não precisa conhecer os assinantes, e quem assina só recebe os tópicos que escolheu. 
+               Isso cria uma arquitetura mais organizada e adaptável.</p>
+
+            <p>Esse formato é ideal para aplicações modernas, já que facilita a transmissão de informações para muitas pessoas 
+               ou sistemas ao mesmo tempo.</p>
+        </section>
+
+        <section>
+            <h2>Como funciona?</h2>
+            <p>O processo ocorre em três partes: um <strong>publicador</strong> envia uma mensagem, o <strong>tópico</strong> 
+               recebe e organiza essa mensagem, e todos os <strong>assinantes</strong> ligados ao tópico recebem o conteúdo.</p>
+
+            <p>Esse fluxo permite que vários assinantes recebam a mesma mensagem sem que o publicador precise enviá-la repetidamente.</p>
+
+            <p>Assim, o Pub/Sub melhora a comunicação em sistemas distribuídos, garantindo simplicidade e eficiência no envio 
+               de informações.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Guia de Documentação Pub/Sub - Página Inicial</p>
+    </footer>
+</body>
+</html>

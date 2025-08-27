@@ -1,0 +1,68 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+    color: #222;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    background: #198754; /* verde simples */
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+}
+
+/* Navegação */
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo */
+main {
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #198754;
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+/* Rodapé */
+footer {
+    background: #e9ecef;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    color: #333;
+    margin-top: 20px;
+}
